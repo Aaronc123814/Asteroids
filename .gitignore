@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.log
+
+# Local Claude Code config (machine-specific permissions)
+.claude/settings.local.json

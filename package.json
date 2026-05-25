@@ -1,0 +1,14 @@
+{
+  "name": "asteroids",
+  "version": "1.0.0",
+  "description": "Arcade Asteroids with a model-based MCTS AI that plays it",
+  "main": "mcts.js",
+  "scripts": {
+    "serve": "npx --yes http-server -p 8080 -c-1 .",
+    "play": "node play-mcts.js 10 180 4000",
+    "play:strong": "node play-mcts.js 10 400 4000 full"
+  },
+  "keywords": ["asteroids", "mcts", "game-ai"],
+  "license": "ISC",
+  "type": "commonjs"
+}
